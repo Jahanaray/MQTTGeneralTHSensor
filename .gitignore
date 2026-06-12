@@ -1,0 +1,27 @@
+# Local configuration files - CONTAINS SECRETS
+config.h
+*.local.h
+secrets.h
+credentials.h
+
+# Arduino IDE generated files
+*.sublime-project
+*.sublime-workspace
+Arduino/
+
+# PlatformIO generated files
+.vscode/
+pio-builds/
+pio-test/
+pio-cache/
+.platformio/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+*.swp
+*.swo
+*~
